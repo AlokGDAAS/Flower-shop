@@ -1,0 +1,21 @@
+.nav-hover {
+    cursor: pointer;
+    transition: color 0.3s ease; /* smooth hover */
+}
+
+.nav-hover:hover {
+    color: var(--quadnary);
+}
+
+.divider-sm {
+    padding: 1rem 0rem;
+}
+
+.link > li {
+    cursor: pointer;
+    transition: color 0.3s ease; /* smooth hover */
+}
+
+.link > li:hover {
+    color: var(--ternary);
+}

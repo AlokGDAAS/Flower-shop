@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+:root{
+    font-size: clamp(8px ,1vw , 48px);
+--primary:#3F4231;
+--secondary:#FFAD24;
+--ternary:#A36200;
+--quadnary:#6D6F62;
+--penta:#ECF0DA;
+--white:#FFFFFF;
+--bg_white:#FCFFEE;
+--black:#000000;
+}
