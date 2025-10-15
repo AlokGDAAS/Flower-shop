@@ -54,6 +54,11 @@ import image_52 from './images/image_52.jpg'
 import image_53 from './images/image_53.jpg'
 import image_54 from './images/image_54.avif'
 import image_55 from './images/image_55.png'
+import image_56 from './images/image_56.avif'
+import image_57 from './images/image_57.avif'
+import image_58 from './images/image_58.avif'
+import image_59 from './images/image_59.avif'
+import image_60 from './images/image_60.avif'
 
 export const assets = {
     image_1,
@@ -111,4 +116,9 @@ export const assets = {
     image_53,
     image_54,
     image_55,
+    image_56,
+    image_57,
+    image_58,
+    image_59,
+    image_60,
 }

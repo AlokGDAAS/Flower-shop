@@ -33,7 +33,7 @@ const Footer = () => {
                     </div>
                     {/* Address */}
                     <div className='hidden md:block'>
-                        <p className='pb-2'>Florawise Solutions Pvt Ltd , Parishram House, Punit Pol, Vadodara, Gujarat, India. 390001</p>
+                        <p className='pb-2'>Pushp Kala Kendra , Dubey Ka Parao Agra Road Aligarh</p>
                         <p className='text-[10px]'>© Alok Dev, 2022-2025</p>
                     </div>
                     </div>
@@ -67,7 +67,7 @@ const Footer = () => {
                 </div>
 
             {/* Address */}
-            <div className=' md:block text-center w-11/12 mx-auto  my-8 md:my-0'>
+            <div className=' md:block text-center w-11/12 mx-auto  my-8 md:my-0 md:hidden'>
                 <p className='pb-2'>Pushp Kala Kendra , Dubey Ka Parao Agra Road Aligarh</p>
                 <p className='md:text-[10px] '>© Alok Dev, 2022-2025</p>
             </div>

@@ -3,7 +3,8 @@ import { assets } from "../../assets/assets";
 
 const Section_1 = ({data})=>{
   return(
-    <div className="">
+
+    <div className=" p-8 md:p-0">
           {/* first */}
           <div className="flex items-center justify-between">
             {/* image */}
@@ -95,16 +96,23 @@ const Main_1 = () => {
         {/* Right */}
         <div className="basis-9/24 px-10 md:px-0">
         <div className="relative bg-[var(--bg_white)]  md:px-8 px-16 md:pt-8 pt-12 pb-24 rounded-[30px] shadow-lg boder border-2 border-[var(--ternary)] text-[var(--primary)] mb-8 ">
+          <div className="">
           <h2 className="font-bold md:text-xl text-4xl md:pb-1 pb-4 ">Have a Question ?</h2>
           <p className="font-bold md:font-medium md:text-sm text-xl py-4 md:py-0">Read Our Frequently Asked Questions</p>
           <button className="bg-[var(--ternary)] md:px-8 px-12 md:py-2 py-4 rounded-full text-[var(--bg_white)] md:text-sm text-2xl cursor-pointer mt-2">Faq</button>
+          </div>
+
           <hr className="md:my-8 my-12"/>
-          <h2 className="font-bold md:text-xl text-4xl md:pb-1 pb-4">Manage Your Subscription</h2>
+          <div>
+            <h2 className="font-bold md:text-xl text-4xl md:pb-1 pb-4">Manage Your Subscription</h2>
           <p className="font-bold md:font-medium md:text-sm text-xl py-4 md:py-0">
             Pause/resume delivery, change pack, make payment, check billing
             history, raise a support ticket and more!
           </p>
           <button className="bg-[var(--ternary)] md:px-8 px-12 md:py-2 py-4  rounded-full text-[var(--bg_white)] md:text-sm text-2xl cursor-pointer mt-4">Subscription</button>
+          </div>
+          
+
           <img src={assets.image_54} alt="image_54" className="absolute -bottom-[1%] -right-[1%] w-20"/>
         </div>
         </div>

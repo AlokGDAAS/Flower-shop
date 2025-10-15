@@ -13,7 +13,7 @@ import { assets } from "../../assets/assets";
 
 export default function Main_slider_1() {
   return (
-    <div className="flex justify-center mt-10 "> {/* centers the whole swiper */}
+    <div className="flex justify-center mt-10 p-8"> {/* centers the whole swiper */}
   
         <Swiper
           modules={[Navigation, Pagination, Autoplay]}
